@@ -31,6 +31,13 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tharun7-arch&show_icons=true&theme=tokyonight)
 
+
+### 🔥 GitHub Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=tharun7-arch&theme=tokyonight)
+
+
+
 ### 💻 Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tharun7-arch&layout=compact&theme=tokyonight)
@@ -53,5 +60,20 @@
 ### 👀 Profile Visitors
 
 ![Profile Views](https://komarev.com/ghpvc/?username=tharun7-arch&label=Profile%20Views&color=blue&style=flat)
+
+---
+
+### 🚀 Featured Projects
+
+#### 🎬 CineVest
+Entertainment Investment Platform
+
+- Building with React, TypeScript and Spring Boot.
+- Connecting creators, producers and investors.
+
+#### ☕ Java DSA
+- Practicing Data Structures and Algorithms.
+- Solving coding problems using Java.
+
 
 
