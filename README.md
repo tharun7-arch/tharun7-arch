@@ -31,12 +31,13 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tharun7-arch&show_icons=true&theme=tokyonight)
 
+---
 
 ### 🔥 GitHub Streak
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=tharun7-arch&theme=tokyonight)
 
-
+---
 
 ### 💻 Most Used Languages
 
@@ -52,8 +53,7 @@
 
 ### 📈 Contribution Graph
 
-[![Tharun's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tharun7-arch&theme=tokyo-night)](https://github.com/tharun7-arch)
-
+[![Tharun's Activity Graph](https://gitshine.com/graph?username=tharun7-arch&theme=tokyo-night)](https://github.com/tharun7-arch)
 
 ---
 
@@ -74,6 +74,3 @@ Entertainment Investment Platform
 #### ☕ Java DSA
 - Practicing Data Structures and Algorithms.
 - Solving coding problems using Java.
-
-
-
