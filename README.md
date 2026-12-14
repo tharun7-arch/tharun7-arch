@@ -36,3 +36,12 @@
 ### 🌐 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/tharun7-arch)
+
+
+
+---
+
+### 📈 Contribution Graph
+
+[![Tharun's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tharun7-arch&theme=tokyo-night)](https://github.com/tharun7-arch)
+
